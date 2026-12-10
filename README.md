@@ -57,5 +57,5 @@ The project utilizes two distinct datasets:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Fartash-421/
+   git clone https://github.com/FARTASH-421/FInal-Project-Machine-Learning--LLM-
    ```
